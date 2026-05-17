@@ -234,9 +234,9 @@ Example issues logged:
 
 | Dataset | Column | Issue | Severity |
 |---|---|---|---|
-| `compiled_global_hse_cai_omega.csv` | `Year Month` | Daily Dataset Not Refreshed | Critical |
+| `compiled_omega.csv` | `Year Month` | Daily Dataset Not Refreshed | Critical |
 | `monthly_ffb_purchase_third_party.csv` | `Plant Code` | New categories detected: `M112`, `M276` | Warning |
-| `compiled_production_cages_unprocessed_carryfw.csv` | `FFB_Cages_Carry_Forward` | 27,142 outliers found | Warning |
+| `compiled_production_unprocessed_carryfw.csv` | `Carry_Forward` | 27,142 outliers found | Warning |
 
 ---
 
@@ -248,11 +248,6 @@ Example issues logged:
 │   ├── Data Quality Curated.ipynb      # Step 1: initial dataset scan & profiling
 │   ├── Data Quality ProfileAll.ipynb   # Step 2: enrich column statistics
 │   └── Data Quality Checkall.ipynb     # Step 3: daily quality checks
-├── Database Schema/
-│   ├── schema.md                       # Full schema documentation
-│   ├── DataQualitySchema.csv           # Schema definition (CSV)
-│   ├── TableLevelMetadata.json         # Sample data
-│   ├── ColumnLevelMetadata.json        # Sample data
-│   └── StatusLog.json                  # Sample data
 └── README.md
+└── schema.md 
 ```
